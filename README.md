@@ -21,6 +21,7 @@ ESP32-S3 Firmware (firmware/): Experiment with 10 MSPS parallel DMA DAC/ADC, esp
 VCR NFC Mod (hardware/): Explore mounting a $3 PN532/RC522 reader/writer inside a VCR lid, with IR control using an ESP32-C3.
 Linux Capture & Compression (host/): Build RTL-SDR (FM/DAB+) and DVB-T2 capture workflows, alongside FFmpeg-based 24-hour ping-pong recording scripts.
 VCR Rescue & Shelf Hosting: Bring old decks back to life (belts, head cleaning, repairs) or host a collection of 30 tapes (approximately one month's recordings).
+
 📜 License
 MIT License — completely free and open for anyone to fork, experiment with, criticise, and improve.
 
